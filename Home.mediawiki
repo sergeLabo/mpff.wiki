@@ -12,10 +12,10 @@ Avec une socket TCP connectée simple à chaque frame
 # Twisted pour python 3.x
 
 # Un thread dans le Blender Game Engine
-## Avantage
-Permet d'utiliser twisted
+Avantage
+* Permet d'utiliser twisted
 
-## Inconvénients
+Inconvénients
 * Marche bien pour recevoir en multicast
 * Un client TCP ne peut envoyer qu'à 10 fps
 
