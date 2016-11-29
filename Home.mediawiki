@@ -4,10 +4,8 @@ Comme dans [https://www.youtube.com/watch?v=Fk--CQZdhZ4 Le Cinquième Élément]
 
 Multi pass car le jeu utilise le multicast pour envoyer des datas à tous les joueurs
 
-# Envoi en TCP par les clients
-
-## 11
-Je teste la syntaxe
+# Envoi en TCP par les clients vers le serveur
+Avec une socket TCP connectée simple à chaque frame
 
 # Envoi en Multicast par le serveur de jeu
 
@@ -15,7 +13,11 @@ Je teste la syntaxe
 
 # Un thread dans le Blender Game Engine
 ## Avantage
+Permet d'utiliser twisted
+
 ## Inconvénients
+* Marche bien pour recevoir en multicast
+* Un client TCP ne peut envoyer qu'à 10 fps
 
 # Des scripts python dans Blender qui n'ont pas besoin d'être rechargés
 
