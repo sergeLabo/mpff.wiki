@@ -11,7 +11,7 @@ Avec une socket TCP connectée simple à chaque frame
 
 # Twisted pour python 3.x
 
-# Un thread dans le Blender Game Engine
+# Un thread dans le Blender Game Engine 2.7x
 Avantage
 * Permet d'utiliser twisted
 
