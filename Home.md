@@ -4,6 +4,9 @@ Comme dans [Le Cinquième Élément](https://www.youtube.com/watch?v=Fk--CQZdhZ4
 
 Multi pass car le jeu utilise le multicast pour envoyer des datas à tous les joueurs
 
+### Blender Game Engine 2.72, python 3.4 et twisted.
+
+
 #### Envoi en Multicast par le serveur de jeu
 
 Le serveur envoie en permanence l'adresse ip locale du serveur. Au lancement d'un jeu, dès que l'ip est reçue par ce jeu, l'envoi en TCP vers le serveur commence.
