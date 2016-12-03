@@ -17,9 +17,13 @@ Avantage:
 
 Inconvénients:
 * Marche bien pour recevoir en multicast
-* Un client TCP ne peut envoyer qu'à 10 fps
+* Un client TCP ne peut envoyer qu'à 10 fps. Une simple socket python assure l'envoi en TCP sur le serveur.
+* Si le jeu est lancé avec ["P"] dans l'interface Blender (ou clic sur Start du panneau Embedded Player), le thread continue à tourner après avoir quitter le jeu avec Echap ! Il faut toujours lancer le jeu avec blenderplayer: clic sur Start de Standalone Player, ou en ligne de commande:
+
+ blenderplayer votre_blend.blend  
 
 #### Des scripts python dans Blender qui n'ont pas besoin d'être rechargés
+Les scripts python doivent être créés / modifiés dans un éditeur externe (par exemple Geany) et n'ont pas besoin d'être rechargés dans Blender. Seuls 2 scripts sont chargés dans Blender en tant que module, et ces scripts ne doivent jamais être modifiés, à savoir main_once.py et main_always.py
 
-#### Le plus difficile; gérer les transitoires
-Il faudrait une class qui crée une ligne de temps sur le serveur
+#### Le plus difficile; gérer les transitoires et les événements dans le temps
+Il faudrait une class qui crée une ligne de temps sur le serveur ....
